@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BlazorFrontend/BlazorFrontend.csproj" />
+  <Project Path="ResilienceDemo.AppHost/ResilienceDemo.AppHost.csproj" />
+  <Project Path="ResilienceDemo.ServiceDefaults/ResilienceDemo.ServiceDefaults.csproj" />
+  <Project Path="WeatherApi/WeatherApi.csproj" />
+</Solution>
